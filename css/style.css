@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa;
+}
+
+.navbar {
+  display: flex;
+  justify-self: space-between;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 0 5%;
+  height: 70px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logotitle {
+  margin-left: 13px;
+  letter-spacing: 5px;
+  font-size: 40px;
+  font-family: "LiSu";
+}
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin-left: auto;
+}
+
+.nav-links li {
+  margin-left: 35px;
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a:hover {
+  color: #4a6cf7;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #4a6cf7;
+  transition: width 0.3s ease;
+}
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* 以下是首页index的css */
+.indexpage1 {
+  height: 100vh;
+
+  position: relative;
+  /* background: url("images/img.jpg") center/cover; */
+}
+.bg-image {
+  position: relative;
+  height: 500px;
+  width: 100vw;
+  background-position: center;
+}
+
+div.image1-2 {
+  display: flex;
+  height: 500px;
+  /* align-items: center; */
+  padding: 50px 50px;
+  /* background-color: red; */
+  gap: 70px;
+}
+
+.title1 {
+  /* background-color: blue; */
+  text-align: center;
+  width: 700px;
+  color: white;
+}
+.title1-1 {
+  font-size: 90px;
+  letter-spacing: 40px;
+  font-family: "STXingkai";
+}
+.title1-2 {
+  font-size: 30px;
+  font-family: "KaiTi";
+}
+.title1-3 {
+  font-family: "KaiTi";
+  margin-bottom: 30px;
+}
+.title1-4 {
+  text-align: right;
+  font-size: 30px;
+  font-family: "KaiTi";
+}
+
+.indexpage2 {
+  background: url("../images/Bitmap1.png") repeat center/cover;
+  text-align: center;
+  width: 100%;
+}
+ul li {
+  list-style: none;
+}
+.text1-1 {
+  font-size: 30px;
+  line-height: 50px;
+  color: white;
+}
+.text1-1 li {
+  font-family: "KaiTi";
+}
+.MPA img {
+  width: 600px;
+}
+.introimg img {
+  width: 900px;
+  margin-bottom: 20px;
+}
+.introtext {
+  display: inline-block;
+  width: 900px;
+  background: #e5ceb0;
+  font-size: 25px;
+  line-height: 40px;
+  text-indent: 2em;
+  text-align: left;
+  padding: 10px;
+  border-radius: 40px;
+  margin-bottom: 30px;
+}
+.introtext p {
+  font-family: "KaiTi";
+}
+/* 以下是展示页 */
+
+/* .showpage {
+  position: relative;
+  background-image: url("images/Bitmap2.png") center/cover;
+  width: 2381px;
+  height: 3367px;
+} */
+
+/* .showpage img {
+  width: 100%;
+  background-position: center;
+  background-size: 50%;
+}
+*/
+/* .showpage {
+  background-image: ;
+  background-size: cover;
+  background-repeat: no-repeat;
+} */
+
+/* .bg-image2 {
+  position: absolute;
+  display: flex;
+  height: 100vh;
+  margin-top: 217px;
+  margin-bottom: 217px;
+  background-image: url(../images/Bitmap2-1.png);
+  background-position: top center;
+  background-size: cover;
+  z-index: 10;
+} */
+/* .bg-image2 {
+  position: absolute; */
+/* background-image: url(../images/Bitmap2.png); */
+/* height: 100vh;
+  width: 100vw;
+  margin: 100px 80px 100px 80px;
+  background-position: top center;
+} */
+
+.showpage {
+  background-image: url(../images/Bitmap2.png);
+  background-size: contain;
+  background-repeat: repeat-y;
+  width: 100%;
+  min-height: 100vh;
+}
+.showpage1 {
+  width: 90%;
+  top: 150px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  /* background-color: #836fab; */
+  text-align: center;
+}
+
+.showtitle {
+  display: block;
+
+  font-size: 100px;
+  font-family: "STXingkai";
+  /* background-color: #4a6cf7; */
+  margin-bottom: 10px;
+}
+
+.showimg1 {
+  margin: 0 auto;
+  width: 1100px;
+  border: 7px dashed #836fab;
+  border-radius: 30px;
+  margin-bottom: 10px;
+}
+.showimg1 img {
+  width: 1000px;
+}
+
+.jlcard {
+  width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+  /* background-color: #fff; */
+}
+
+.jlcard p {
+  display: inline-block;
+}
+.jltext {
+  font-size: 50px;
+  font-family: "STXingkai";
+}
+.jltext::before {
+  content: "";
+  width: 60px;
+  height: 45px;
+  background-image: url("../images/wind.png");
+  background-size: 110%;
+  position: absolute;
+  left: 100px;
+}
+
+.jlimg {
+  height: 350px;
+  margin-bottom: 30px;
+}
+.jlimg img {
+  width: 1100px;
+}
+.jldetailtext {
+  width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+  font-size: 50px;
+  font-family: "STXingkai";
+}
+.jldetailimg {
+  height: 370px;
+  margin-bottom: 180px;
+}
+.jldetailimg img {
+  width: 1100px;
+}
+.gccard {
+  display: flex;
+  width: 1010px;
+  margin: 0 auto;
+}
+.windimg {
+  width: 70px;
+  height: auto;
+}
+.gctext {
+  width: 130px;
+  font-size: 40px;
+  font-family: "STXingkai";
+}
+.gcintro {
+  width: 270px;
+}
+.gcimg {
+  width: 1100px;
+  height: auto;
+  margin-bottom: 400px;
+}
+
+.fbcard {
+  display: flex;
+  width: 1100px;
+  margin: 0 auto;
+  align-items: center;
+}
+.fbimg {
+  width: 1100px;
+  height: auto;
+}
+.fbdetail {
+  width: 1100px;
+  height: auto;
+  padding-bottom: 100px;
+}
+.jmcard {
+  display: flex;
+  width: 1100px;
+  margin: 0 auto;
+  margin-bottom: 50px;
+}
+.bgcarddetail {
+  display: flex;
+  width: 1100px;
+  margin: 0 auto;
+  /* background-color: red; */
+  padding-left: 50px;
+  align-items: center;
+}
+.bgdetailtext {
+  font-size: 50px;
+  font-family: "STXingkai";
+}
+.bgcardtext {
+  font-size: 30px;
+}
+.bgcard {
+  width: 1100px;
+  height: auto;
+  margin-bottom: 300px;
+}
+
+.map {
+  display: flex;
+  width: 1100px;
+  margin: 0 auto;
+}
+.maptitle {
+  width: 200px;
+  font-size: 40px;
+  font-family: "STXingkai";
+}
